@@ -16,14 +16,14 @@ body {
 header {
     background-color: #333;
     color: white;
-    padding: 20px;
+    padding: 25px;
     text-align: center;
 }
 
 /* Menú de navegación */
 nav {
     background-color: #555;
-    padding: 10px;
+    padding: 15px;
 }
 
 nav a {
@@ -34,7 +34,7 @@ nav a {
 
 /* Contenido principal */
 main {
-    padding: 20px;
+    padding: 25px;
 }
 
 /* Pie de página */
@@ -42,6 +42,6 @@ footer {
     background-color: #333;
     color: white;
     text-align: center;
-    padding: 10px;
+    padding: 15px;
     margin-top: 20px;
 }
